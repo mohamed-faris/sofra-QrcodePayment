@@ -1,0 +1,1250 @@
+My business Idea will be called (Sofra), So I need you to write a prompt for claude code to build the website(currenly connected to github repo) and I will give you the main website of what website(in html file uplouded) I want to be looks like and works the same as it is.
+
+I Have idea to build which is Table payment business scervice.
+The idea is like [https://qlub.io](https://qlub.io/ae/en)
+It is a QR code scan will be in a table in cafe/resturant to pay the bill.
+a digital restaurant technology platform that makes dining payments and ordering faster using digital tools.
+
+here is an exmaple of what after scanning the QRcode looks like : https://app.qlub.io/qr/ae/ten-11-marina-mall/12/_/_/86f933cf49/qsr?lang=en
+check also the html file uplouded, I will be attaching these html files to claude code.
+Briefly, it helps restaurants by offering:
+
+* QR code payments: Customers scan a QR code, view their bill, split it, add tips, and pay directly from their phone without waiting for staff.
+* Digital menus: Restaurants can provide online menus that customers browse on their phones.
+* Order & Pay: Guests can order and pay digitally from their devices.
+* Payment links & contactless terminals: Useful for catering, events, and faster checkout.
+* Rewards/loyalty features: Helps restaurants increase repeat customers.
+
+In simple words: Qlub replaces the traditional "wait for the waiter to bring the bill and card machine" process with a quick phone-based payment experience for restaurants and hotels.
+
+the customer will scan the QR code and order and if he want to pay now or after he finish (becuase he may order more after few minuts).
+he can split it between his friends.
+When a customer scans a Qlub QR code at a restaurant, the experience is usually designed as a mobile web app (no app download required). The flow looks like this:
+1. QR Scan → Welcome Screen
+The customer scans the QR code placed on the table.
+A mobile browser opens a restaurant-branded page:
+
+```
+
+```
+
+
+```
+--------------------------------
+        Restaurant Logo
+
+   Welcome to [Restaurant Name]
+
+   Table: 12
+
+   Enjoy your dining experience
+
+   [ View Menu ]
+--------------------------------
+```
+
+Possible elements:
+
+*  Restaurant logo and name 
+*  Branch/location information 
+*  Table number automatically detected 
+*  Language selector (English/Arabic, etc.) 
+*  Button: View Menu or Start Order 
+
+2. Digital Menu UI
+After clicking, the customer sees a mobile-friendly menu.
+Example layout:
+
+```
+
+```
+
+
+```
+--------------------------------
+[Restaurant Logo]
+
+Search 🔍
+
+Categories:
+🍔 Starters
+🥗 Salads
+🍕 Main Course
+🍰 Desserts
+🥤 Drinks
+
+--------------------------------
+
+Popular Items
+
+[Image]
+Truffle Burger
+AED 65
+
+Description:
+Beef patty, cheese,
+truffle sauce
+
+      + Add
+
+--------------------------------
+
+[Image]
+Caesar Salad
+AED 45
+
+Fresh lettuce, parmesan
+
+      + Add
+
+--------------------------------
+Cart (2 items)     AED 110
+[View Cart]
+--------------------------------
+```
+
+Menu features:
+
+*  Food photos 
+*  Item descriptions 
+*  Prices 
+*  Allergens (nuts, gluten, etc.) 
+*  Customizations 
+
+Example:
+
+```
+
+```
+
+
+```
+Chicken Burger
+
+Choose size:
+○ Regular
+○ Double (+AED 15)
+
+Extras:
+☐ Cheese +AED 5
+☐ Extra sauce +AED 3
+
+[Add to Cart]
+```
+
+3. Cart Screen
+When customers finish selecting items:
+
+```
+
+```
+
+
+```
+--------------------------------
+Your Order
+
+2 x Truffle Burger
+AED 130
+
+1 x Cola
+AED 12
+
+--------------------
+Subtotal       AED 142
+
+Service Fee    AED 7
+
+VAT             AED 7.45
+
+Total           AED 156.45
+
+[Proceed to Checkout]
+--------------------------------
+```
+
+Options:
+
+*  Edit quantity 
+*  Remove items 
+*  Add notes 
+
+Example:
+"No onions please"
+4. Ordering Options
+Depending on the restaurant setup, the customer may see:
+Option A: Pay Only (common in Qlub)
+Customer already ate and only wants to pay.
+
+```
+
+```
+
+
+```
+Your Bill
+
+Total: AED 250
+
+How would you like to pay?
+
+[ Pay Full Bill ]
+
+[ Split Bill ]
+
+[ Ask Others To Pay ]
+```
+
+Option B: Order + Pay
+Customer orders from the table:
+
+```
+
+```
+
+
+```
+Order Type:
+
+○ Dine-in
+○ Takeaway
+
+Table: 12
+
+[Confirm Order]
+```
+
+The kitchen receives the order.
+5. Split Bill Screen
+One of Qlub's key features.
+Example:
+
+```
+
+```
+
+
+```
+Split Payment
+
+Your total:
+AED 320
+
+Choose:
+
+○ Pay Entire Bill
+
+○ Split Equally
+
+○ Pay Selected Items
+
+
+Number of people:
+
+  -   4   +
+
+Each person:
+AED 80
+
+
+[Continue]
+```
+
+Or:
+
+```
+
+```
+
+
+```
+Select items:
+
+☑ Burger AED 65
+☑ Fries AED 20
+☐ Steak AED 120
+
+Your total:
+AED 85
+
+[Pay]
+```
+
+6. Payment Screen
+The payment page is similar to an online checkout.
+
+```
+
+```
+
+
+```
+--------------------------------
+
+Payment
+
+Total:
+AED 156.45
+
+
+Choose payment method:
+
+💳 Card
+
+Apple Pay
+
+Google Pay
+
+Samsung Pay
+
+Wallet
+
+
+Card Number:
+_____________
+
+Expiry:
+_____
+
+CVV:
+_____
+
+[Pay AED 156.45]
+
+--------------------------------
+```
+
+For UAE customers, common options:
+
+*  Apple Pay 
+*  Google Pay 
+*  Visa/Mastercard 
+*  Local payment gateways 
+
+7. Payment Confirmation
+After successful payment:
+
+```
+
+```
+
+
+```
+--------------------------------
+
+✓ Payment Successful
+
+Thank you!
+
+Your receipt has been sent to:
+
+example@email.com
+
+
+Rate your experience:
+
+⭐⭐⭐⭐⭐
+
+
+[View Receipt]
+
+[Order Again]
+
+--------------------------------
+```
+
+Overall Customer Journey
+
+```
+
+```
+
+
+```
+Scan QR
+   ↓
+Restaurant Page
+   ↓
+Digital Menu
+   ↓
+Select Food
+   ↓
+Cart
+   ↓
+Checkout
+   ↓
+Split Bill (optional)
+   ↓
+Pay
+   ↓
+Digital Receipt
+```
+
+UI Style
+A platform like Qlub generally aims for:
+
+* Very simple mobile-first design 
+*  Large food images 
+*  Minimal buttons 
+*  Few steps to payment 
+*  Restaurant branding (logo/colors) 
+*  Apple Pay–style fast checkout experience 
+
+The main goal is: customer should go from QR scan → menu → payment in less than 1–2 minutes.
+
+You are probably thinking in the right direction, but the exact Qlub fee structure is not publicly listed as a fixed 2–3% on their website. Qlub publicly describes its product as a payment solution integrated with restaurants' POS systems, but does not publish a standard transaction percentage.
+The 2–3% number comes from how payment businesses normally work:
+Example:
+
+```
+
+```
+
+
+```
+Restaurant bill: AED 500
+
+Possible fee:
+2% = AED 10
+3% = AED 15
+
+Customer pays:
+AED 500 + possible fee (depending on restaurant setup)
+```
+
+But there are different ways this can work:
+Model 1 — Restaurant pays Qlub (common SaaS/payment model)
+
+```
+
+```
+
+
+```
+Customer pays AED 500
+
+Customer sees:
+AED 500
+
+Restaurant receives:
+AED 485-490
+
+Qlub keeps:
+AED 10-15
+```
+
+The customer does not notice anything.
+Model 2 — Customer pays a convenience/service fee
+Some restaurants choose to pass the cost to the customer:
+
+```
+
+```
+
+
+```
+Bill:
+AED 500
+
+Qlub fee:
+AED 10
+
+Total:
+AED 510
+```
+
+This has caused some customer complaints in the UAE because people feel they are paying extra for a payment method. 
+Why would a restaurant accept paying 2–3%?
+Because they may calculate:
+Before Qlub:
+
+```
+
+```
+
+
+```
+Waiter spends:
+5 minutes collecting payment
+
+Customer waits:
+10 minutes
+
+Table turnover:
+Slow
+```
+
+After Qlub:
+
+```
+
+```
+
+
+```
+Payment:
+10 seconds
+
+Tables free faster
+
+More customers served
+```
+
+Example:
+A restaurant has:
+
+```
+
+```
+
+
+```
+Average bill: AED 400
+
+20 tables/day
+
+Extra table turnover:
+2 tables
+
+Extra revenue:
+AED 800/day
+```
+
+Paying a few hundred dirhams in fees can be worth it.
+The interesting business model
+The genius part is not the QR code.
+The business model is:
+
+```
+
+```
+
+
+```
+Every restaurant payment
+          ↓
+Small percentage fee
+          ↓
+Thousands of restaurants
+          ↓
+Large recurring revenue
+```
+
+It is similar to how:
+
+*  Stripe earns from payments 
+*  Visa/Mastercard earn from transactions 
+*  Delivery apps earn commissions 
+
+The challenge is volume.
+Example:
+If Qlub processes:
+
+```
+
+```
+
+
+```
+AED 1 billion/year
+
+2% fee
+
+= AED 20 million revenue
+```
+
+The bigger Qlub becomes, the stronger the model becomes.
+The important question is:
+Why would a restaurant choose Qlub instead of just using a normal card machine?
+The answer is not only payment processing. They are buying:
+
+*  Faster table turnover 
+*  Less waiter workload 
+*  Bill splitting 
+*  Digital receipts 
+*  Customer behavior data 
+*  Tips management 
+*  Ordering features 
+*  POS integration 
+
+The payment fee is just the "door" into the restaurant ecosystem.
+
+So yes, a 2–3% range sounds plausible for a payment-related business model, but Qlub's exact commercial agreement with each restaurant may vary.
+
+
+That is actually one of the most important technical ideas behind a Qlub-like business. The connection between the POS/cashier system and the table QR code is where the product becomes much more valuable than just "a QR menu."
+The concept is:
+Each QR code represents a specific physical table, and your platform links that table identity to the restaurant's POS system.
+Let's break down how it works.
+1. Each table has a unique QR code
+Example restaurant:
+
+```
+
+```
+
+
+```
+Restaurant: ABC Restaurant
+
+Tables:
+
+Table 1 → QR Code A001
+Table 2 → QR Code A002
+Table 3 → QR Code A003
+Table 4 → QR Code A004
+```
+
+The QR code does not just contain:
+
+```
+
+```
+
+
+```
+https://yourapp.com/menu
+```
+
+It contains something like:
+
+```
+
+```
+
+
+```
+https://yourapp.com/r/abc/table/004
+```
+
+When scanned:
+Your system knows:
+
+```
+
+```
+
+
+```
+Restaurant = ABC
+Branch = Downtown
+Table = 4
+```
+
+2. The customer scans Table 4 QR
+Customer sees:
+
+```
+
+```
+
+
+```
+Welcome to ABC Restaurant
+
+Table: 4
+
+Menu
+Order
+View Bill
+Pay
+```
+
+Behind the scenes:
+Your backend creates a session:
+
+```
+
+```
+
+
+```
+Session ID:
+847392
+
+Restaurant:
+ABC
+
+Table:
+4
+
+Status:
+Occupied
+```
+
+3. Connection with POS system
+The POS normally has:
+
+```
+
+```
+
+
+```
+Tables:
+
+Table 1
+Table 2
+Table 3
+Table 4
+```
+
+Your system needs to map:
+
+```
+
+```
+
+
+```
+Your Platform          Restaurant POS
+
+Table ID 004   <---->  Table 4
+```
+
+Now they are synchronized.
+4. Example order flow
+Customer orders:
+
+```
+
+```
+
+
+```
+Table 4
+
+1x Burger
+1x Fries
+1x Cola
+
+Total:
+AED 85
+```
+
+Your system sends:
+
+```
+
+```
+
+
+```
+Order:
+{
+ restaurant: ABC,
+ table: 4,
+ items:[
+  Burger,
+  Fries,
+  Cola
+ ]
+}
+```
+
+To POS.
+POS receives:
+
+```
+
+```
+
+
+```
+NEW ORDER
+
+Table 4
+
+Burger x1
+Fries x1
+Cola x1
+```
+
+Kitchen prints:
+
+```
+
+```
+
+
+```
+KITCHEN TICKET
+
+TABLE 4
+
+Burger
+Fries
+Cola
+```
+
+5. Payment flow
+Customer finishes eating.
+POS already has:
+
+```
+
+```
+
+
+```
+Table 4
+
+Food:
+AED 100
+
+Drinks:
+AED 30
+
+Tax:
+AED 6.5
+
+Total:
+AED 136.5
+```
+
+Your system requests:
+
+```
+
+```
+
+
+```
+GET BILL
+
+Restaurant:
+ABC
+
+Table:
+4
+```
+
+POS returns:
+
+```
+
+```
+
+
+```
+Bill #55091
+
+Amount:
+AED 136.5
+```
+
+Customer pays:
+
+```
+
+```
+
+
+```
+Apple Pay
+
+AED 136.5
+```
+
+Your system sends:
+
+```
+
+```
+
+
+```
+Payment successful
+
+Close table 4
+```
+
+POS updates:
+
+```
+
+```
+
+
+```
+Table 4
+Status:
+PAID
+AVAILABLE
+```
+
+6. The difficult part: POS integration
+Every restaurant may have a different POS.
+Examples:
+
+*  Oracle Micros 
+*  Toast 
+*  Lightspeed 
+*  Revel 
+*  Square 
+*  Foodics (very common in MENA) 
+*  Tabit 
+*  Custom POS systems 
+
+You cannot build one connection.
+You need an integration layer:
+
+```
+
+```
+
+
+```
+                Your Platform
+
+                     |
+              POS Connector Layer
+
+        /          |          \
+       
+ Foodics     Micros      Custom POS
+```
+
+Your system translates:
+Your format:
+
+```
+
+```
+
+
+```
+CREATE_ORDER
+PAYMENT_COMPLETE
+GET_BILL
+```
+
+Into each POS's language.
+
+Yes — that is an important distinction. What you described is actually closer to Qlub's pay-at-table workflow, and it changes the technical design significantly.
+The customer is not necessarily ordering through the QR code. The QR code is mainly a digital bridge between the physical table and the payment system.
+The flow you described is:
+
+```
+
+```
+
+
+```
+Customer sits at Table 12
+        ↓
+Scans QR code
+        ↓
+System knows: "Customer is at Table 12"
+        ↓
+Customer tells waiter the order verbally
+        ↓
+Waiter enters order into POS
+        ↓
+POS creates the bill for Table 12
+        ↓
+Qlub receives the updated bill
+        ↓
+Customer opens QR page
+        ↓
+Sees bill
+        ↓
+Pays / splits / tips
+```
+
+This is actually a very smart approach.
+Why Qlub chose this model
+1. They avoid changing restaurant behavior
+Restaurants already have a workflow:
+
+```
+
+```
+
+
+```
+Customer
+   ↓
+Waiter
+   ↓
+POS
+   ↓
+Kitchen
+```
+
+If a startup comes and says:
+"Your customers will now order themselves."
+Many restaurants will resist because:
+
+*  Waiters lose control 
+*  Fine dining experience changes 
+*  Staff need training 
+*  POS workflow changes 
+
+Qlub says:
+"Keep your existing operation. We only improve payment."
+That makes adoption much easier.
+The technical magic: Table-to-POS mapping
+The key is not ordering.
+The key is:
+
+```
+
+```
+
+
+```
+QR Code
+   |
+   |
+Table Identity
+   |
+   |
+POS Table Number
+   |
+   |
+Open Bill
+```
+
+Example:
+Restaurant POS:
+
+```
+
+```
+
+
+```
+Table 12
+----------------
+Burger     80
+Water      10
+Dessert    40
+
+Total:
+130 AED
+```
+
+Qlub knows:
+
+```
+
+```
+
+
+```
+QR-98231
+=
+Restaurant ABC
+=
+Table 12
+```
+
+So when the customer opens Qlub:
+It asks:
+"Show me the bill for Table 12."
+How does Qlub know the bill changed?
+There are a few possible methods:
+Method 1 — POS API integration (best)
+POS sends updates:
+
+```
+
+```
+
+
+```
+POS
+ |
+ |
+API
+ |
+ |
+Qlub
+
+New item added:
++ Burger AED 80
+```
+
+The customer sees:
+
+```
+
+```
+
+
+```
+Current bill:
+
+Burger     AED 80
+Water      AED 10
+
+Total:
+AED 90
+```
+
+Method 2 — POS middleware
+Some POS systems don't have good APIs.
+So you install a small connector:
+
+```
+
+```
+
+
+```
+POS Machine
+
+     |
+     |
+Local Connector
+
+     |
+     |
+Qlub Cloud
+```
+
+The connector reads the bill data and sends it securely.
+Method 3 — Manual bill request
+Lower-tech restaurants:
+Waiter closes the bill:
+
+```
+
+```
+
+
+```
+POS:
+Send bill to Qlub
+```
+
+Then customer pays.
+Why this model is powerful
+Because Qlub is not competing with waiters.
+It is helping them.
+The waiter still:
+
+*  Recommends food 
+*  Takes orders 
+*  Provides hospitality 
+
+But removes the annoying part:
+
+```
+
+```
+
+
+```
+"Can we get the bill?"
+"Can you bring the card machine?"
+"Can you split this?"
+```
+
+The split bill feature is where it becomes interesting
+Normally:
+POS has:
+
+```
+
+```
+
+
+```
+Table 12
+Total:
+AED 500
+```
+
+Customer side:
+
+```
+
+```
+
+
+```
+Split options:
+
+1. Pay full amount
+
+2. Split equally
+
+5 people:
+AED 100 each
+
+3. Select items
+```
+
+The customer does not need the waiter.
+This saves a lot of time.
+My opinion on this model
+I think Qlub made a very strategic decision.
+If they started with:
+
+```
+
+```
+
+
+```
+Scan QR
+↓
+Browse menu
+↓
+Order yourself
+↓
+Pay
+```
+
+They would be competing with:
+
+*  Menu apps 
+*  Ordering systems 
+*  POS companies 
+
+Much harder.
+Instead they chose:
+
+```
+
+```
+
+
+```
+Existing restaurant workflow
++
+Instant digital payment
+```
+
+The adoption barrier is much lower.
+If you build something similar for Egypt/Jordan, I would seriously consider this model first.
+Your first version could be:
+
+```
+
+```
+
+
+```
+QR Code
+    |
+    |
+Identify table
+    |
+    |
+Connect to POS
+    |
+    |
+Show live bill
+    |
+    |
+Pay + Split
+```
+
+Do not start with ordering.
+The restaurant already has a waiter and POS. Your job is to remove the payment friction.
+The interesting question for your market is actually not the QR. It is:
+
+write a detialed pormpt for claude code, if you have misunderstanding or some question tell me please
